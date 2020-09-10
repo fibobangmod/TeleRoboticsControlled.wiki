@@ -4,8 +4,8 @@ Grid 4x3
 
 
 ## Blockly Code
->> Movement  >> Forward
-                   
+>> Movement  
+             >> Forward      
              >> Left
              >> Right
 
