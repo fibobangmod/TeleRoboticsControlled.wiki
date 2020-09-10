@@ -7,7 +7,7 @@ Grid 4x3
 ### Movement  
 ![](https://github.com/fibobangmod/TeleRoboticsControlled/blob/master/blocklycodepic/Movement.jpg?raw=true)
 #### > Move Forward  
-![](https://github.com/fibobangmod/TeleRoboticsControlled/blob/master/blocklycodepic/move.jpg?raw=true)  
+![](https://github.com/fibobangmod/TeleRoboticsControlled/blob/master/blocklycodepic/move.jpg?raw=true)
 The robot will move forward.
 #### > Turn Left
 ![](https://github.com/fibobangmod/TeleRoboticsControlled/blob/master/blocklycodepic/left.jpg?raw=true)
