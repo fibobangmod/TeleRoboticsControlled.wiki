@@ -5,7 +5,9 @@ Grid 4x3
 
 ## Blockly Code
 ### Movement  
-#### > Move Forward      
+#### > Move Forward    
+The robot will move forward.
+
 #### > Turn Left
 #### > Turn Right
 
